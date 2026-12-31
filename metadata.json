@@ -1,0 +1,6 @@
+{
+  "name": "SakuraChat",
+  "description": "Anime-themed messaging app with chats, updates, calls, linked devices, custom wallpapers, iOS-inspired fonts & emojis, and Sakura AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
